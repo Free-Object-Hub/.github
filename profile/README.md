@@ -20,7 +20,7 @@ Seriously though, I (MIOBOMB) am so confident in the insane non-obviousness and 
 ## Status  
 Object Hub is in public beta  
 The site is running in production, but some of the old infrastructure is gradually being replaced  
-At the same time, the client side of Object Hub is basically its own engine, this is both technical debt and an advantage. On one hand, having your own stack is harder to maintain, on the other hand it allows us to use more narrow and specific features and optimizations that are not available when using ready-made solutions  
+At the same time, web client of Object Hub is basically its own engine, this is both technical debt and an advantage. On one hand, having your own stack is harder to maintain, on the other hand it allows us to use more narrow and specific features and optimizations that are not available when using ready-made solutions  
   
 ## Features  
 - Frontend without external dependencies  
@@ -143,13 +143,12 @@ Plans change, so every item has a status. **Next** means it is in active develop
 - - `ojhub-qt` - may be left to the community, see its README for the current state  
 - A custom HTTP revision for MIOBOMB's protocol: no unnecessary headers, `Content-Type: 0` instead of `Your-Mom`  
   
-## Considering
-- `ojhub-android` for Android 4.x as a separate compatibility layer (forcing TLS 1.2), only after the 5.0+ version works  
+## Considering  
 - GHE 3.X: a build pipeline that turns hundreds of source files into a few small bundles, with the file order declared manually by the developer (no magic, compatible with newHelper lazy)  
 - Rolling GHE back to ES3 with a tiny custom Promise polyfill (`then` method only)  
 - `ojhub-powerC` - a C project with a controlled dependency stack where every library is understood  
 - `ojhub-holyC` - real Object Hub backend written on HolyC or ZealC on a TempleOS fork with TCP/IP and VirtIO support (or one we write ourselves). Yes, MIOBOMB are serious. Mostly  
-- Object Hub Protocol 134
+- Object Hub Protocol 142
 - - Remove some died compat elements (like `user.resume` in `/content/getUser.php`)
 - - Backport some elements from objects to arrays (GDPSes, vacancies, user profiles, wikis, etc.) by using as reference GDPS Helper 1.901  
   
