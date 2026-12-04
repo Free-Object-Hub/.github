@@ -7,7 +7,8 @@ We are not a team in the classic sense - it is mostly me (MIOBOMB) plus several 
 [Version loader](https://objecthub.xyz/loader)  
   
 ## In numbers  
-- ~22 000 lines of live code across all repositories  
+- ~25 000 lines of live code across cli+openGo repositories  
+- ~11 000 lines of native code across all native repositories (Dalvik, Darwin, Qt)  
 - Server costs $80/year  
 - Stable 75 FPS on mid-2000s hardware (Athlon 64 X2 3600+, GeForce 8600GT, 75hz 5:4 display, Windows 10 + latest Firefox)  
 - ~1 API request per action (site navigation, search/profile actions)  
