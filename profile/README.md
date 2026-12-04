@@ -40,7 +40,7 @@ Historically, I developed GDPS Helper on a PC from 2005, without an IDE, using a
 - **ojhub-cli** (based on GDPS Helper Engine) - web client, all versions in one repository  
 - **ojhub-qt** - Native client on Qt5, may compatible with Windows XP, working on FreeBSD  
 - **ojhub-dalvik** - Native android client on Java+Views, current target platform is Android 4.4  
-- **ojhub-darwin** - Native iOS client on Swift+UIKit, currently is unpublished  
+- **ojhub-darwin** - Native iOS client on Swift+UIKit, currently just vibecoded and can't be tested  
   
 ## Development Principles  
 - Portability above all - it should work on anything from FreeBSD to Termux on a Xiaomi phone that costs $50  
